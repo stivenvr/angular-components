@@ -5,12 +5,12 @@ import { Product } from './models/product.model';
 import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
 import { ImgComponent } from './components/img/img.component';
-import { ProductComponent } from './components/product/product.component';
+import { Products } from './components/products/products';
 
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [CommonModule, FormsModule, ImgComponent, ProductComponent],
+  imports: [CommonModule, FormsModule, ImgComponent, Products],
   templateUrl: './app.component.html',
   styleUrls: ['./app.component.scss']
 })
